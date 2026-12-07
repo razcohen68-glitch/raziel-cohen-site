@@ -422,6 +422,7 @@ section{ padding:96px 0; }
 /* ---------- insights / blog ---------- */
 .post-body-inner{ padding-top:26px; max-width:620px; color:var(--ink-soft); font-size:16px; }
 .post-body-inner p{ margin:0 0 1.1em; }
+.post-body-inner h2{ font-size:1.35rem; margin:1.8em 0 .6em; color:var(--ink); }
 .post-body-inner .dialogue{ font-style:italic; color:var(--ink); }
 .post-list{ display:grid; gap:22px; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); }
 
