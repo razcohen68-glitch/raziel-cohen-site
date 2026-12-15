@@ -721,3 +721,12 @@ html.nav-compact .nav-drop-menu{ max-height:46vh; overflow-y:auto; -webkit-mask-
 
 /* body zoom (a11y widget) does not rescale vw/min-content; let long links/emails wrap instead of clipping */
 main a{ overflow-wrap:anywhere; }
+
+/* ---------- decorative SVG images (assets/img/) ---------- */
+.hero-bg{ position:absolute; inset:0; width:100%; height:100%; max-width:none; object-fit:cover; z-index:0; pointer-events:none; }
+.hero-art{ display:block; width:100%; max-width:560px; height:auto; aspect-ratio:800 / 450; object-fit:cover; border-radius:var(--radius); margin-top:36px; }
+.article-strip{ margin-top:28px; }
+.article-strip img{ display:block; width:100%; height:auto; aspect-ratio:1260 / 480; max-height:240px; object-fit:cover; object-position:center 40%; border-radius:var(--radius); }
+.page-hero--bg > .container{ position:relative; z-index:1; }
+.page-hero-bg{ opacity:.3; position:absolute; inset:0; width:100%; height:100%; max-width:none; object-fit:cover; z-index:0; pointer-events:none; }
+@media (max-width:640px){ .hero-art{ margin-top:28px; } .article-strip{ margin-top:20px; } }

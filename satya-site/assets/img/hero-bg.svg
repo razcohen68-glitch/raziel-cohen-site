@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice">
+<style>
+.b{transform-box:fill-box;transform-origin:center;animation:br 7s ease-in-out infinite}
+.b2{animation-delay:-2.3s}.b3{animation-delay:-4.6s}
+@keyframes br{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@media (prefers-reduced-motion:reduce){.b{animation:none}}
+</style>
+<defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ebad50" stop-opacity=".22"/><stop offset="1" stop-color="#ebad50" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="520" fill="#fdfcfa"/>
+<circle class="b" cx="210" cy="270" r="290" fill="url(#g)"/>
+<circle class="b b2" cx="210" cy="270" r="185" fill="none" stroke="#ebad50" stroke-opacity=".22" stroke-width="1.5"/>
+<circle class="b b3" cx="210" cy="270" r="115" fill="#f8e1b8" fill-opacity=".6"/>
+<circle class="b b2" cx="70" cy="70" r="70" fill="none" stroke="#b9791f" stroke-opacity=".14" stroke-width="1.5"/>
+<circle class="b" cx="330" cy="470" r="46" fill="#f8e1b8" fill-opacity=".45"/></svg>
