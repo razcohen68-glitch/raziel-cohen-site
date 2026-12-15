@@ -11,13 +11,15 @@ import hashlib, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "satya-site"
 ASSETS = ("styles.css", "script.js")
-PAT = re.compile(r'((?:href|src)=")((?:\.\./|/)?assets/(styles\.css|script\.js))(?:\?v=[0-9a-f]+)?(")')
+PAT = re.compile(r'((?:href|src)=")((?:\.\./|/)?assets/(styles\.css|script\.js|img/[A-Za-z0-9_-]+\.svg))(?:\?v=[0-9a-f]+)?(")')
 
 def version(name):
     return hashlib.sha256((ROOT / "assets" / name).read_bytes()).hexdigest()[:8]
 
 def main(check):
     versions = {n: version(n) for n in ASSETS}
+    for svg in sorted((ROOT / "assets" / "img").glob("*.svg")):
+        versions["img/" + svg.name] = version("img/" + svg.name)
     stale = 0
     for page in sorted(list(ROOT.glob("*.html")) + list(ROOT.glob("insights/*.html"))):
         text = page.read_text(encoding="utf-8")
