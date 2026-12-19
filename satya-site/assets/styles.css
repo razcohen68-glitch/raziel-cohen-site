@@ -864,3 +864,11 @@ h1{ font-weight:700; }
 .site-footer h3{ letter-spacing:0; text-transform:none; }
 .cookie-banner{ background:#1d1d1f; }
 ::selection{ background:var(--coral); color:#fff; }
+
+/* דף הבית - תמונת "מי אני" */
+.ap-aboutgrid{ display:flex; flex-wrap:wrap; gap:48px 64px; align-items:center; }
+.ap-photo{ flex:0 1 340px; min-width:0; }
+.ap-photo img{ display:block; width:100%; max-width:100%; height:auto; border-radius:32px; aspect-ratio:640 / 556; object-fit:cover; }
+.ap-aboutgrid .ap-head{ flex:1 1 420px; min-width:0; }
+.ap .ap-pull{ margin:28px 0 0; padding:0; font-size:20px; line-height:1.55; font-weight:500; color:var(--ap-ink); text-wrap:pretty; }
+.ap .ap-about p.ap-eyebrow{ margin:0 0 12px; font-size:14px; color:var(--ap-blue); }
