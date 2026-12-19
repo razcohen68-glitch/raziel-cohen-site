@@ -730,3 +730,75 @@ main a{ overflow-wrap:anywhere; }
 .page-hero--bg > .container{ position:relative; z-index:1; }
 .page-hero-bg{ opacity:.3; position:absolute; inset:0; width:100%; height:100%; max-width:none; object-fit:cover; z-index:0; pointer-events:none; }
 @media (max-width:640px){ .hero-art{ margin-top:28px; } .article-strip{ margin-top:20px; } }
+
+/* ==========================================================================
+   דף הבית - סגנון Apple (ap-*). אפשר להסיר בשלמותו ולהחזיר את ה-main הישן.
+   ========================================================================== */
+.ap{ --ap-ink:#1d1d1f; --ap-mute:#6e6e73; --ap-blue:#0071e3; --ap-blue-h:#0077ed; --ap-soft:#f5f5f7; font-family:'Heebo',sans-serif; color:var(--ap-ink); background:#fff; }
+.ap *{ font-family:inherit; }
+.ap-wrap{ max-width:1120px; margin-inline:auto; padding-inline:24px; }
+.ap-sec{ padding-block:clamp(72px,9vw,140px); }
+.ap-sec.ap-dark{ background:#000; color:#f5f5f7; }
+.ap-sec.ap-soft{ background:var(--ap-soft); }
+.ap-eyebrow{ font-size:14px; font-weight:600; color:var(--ap-blue); margin:0 0 12px; }
+.ap-dark .ap-eyebrow{ color:#2997ff; }
+.ap h1.ap-h1{ margin:0 auto; max-width:900px; font-size:clamp(2.5rem,5.5vw,4.75rem); font-weight:700; line-height:1.15; letter-spacing:-.015em; text-wrap:balance; }
+.ap h2.ap-h2{ margin:0; font-size:clamp(1.85rem,3.8vw,3.25rem); font-weight:600; line-height:1.15; letter-spacing:-.015em; text-wrap:balance; }
+.ap-lede{ margin:22px 0 0; font-size:clamp(1.1rem,1.6vw,1.35rem); line-height:1.6; color:var(--ap-mute); text-wrap:pretty; max-width:680px; }
+.ap-hero{ text-align:center; padding-block:clamp(64px,9vw,128px) clamp(48px,6vw,88px); }
+.ap-hero .ap-lede{ margin-inline:auto; }
+.ap-actions{ margin-top:36px; display:flex; flex-wrap:wrap; gap:14px 28px; align-items:center; justify-content:center; }
+.ap-btn{ display:inline-flex; align-items:center; background:var(--ap-blue); color:#fff; font-size:17px; font-weight:600; padding:13px 28px; border-radius:999px; transition:background .3s var(--ease); }
+.ap-btn:hover{ background:var(--ap-blue-h); }
+.ap-link{ display:inline-flex; align-items:center; gap:6px; font-size:17px; font-weight:500; color:#0066cc; }
+.ap-dark .ap-link{ color:#2997ff; }
+.ap-link svg{ width:14px; height:14px; transition:transform .4s var(--ease); }
+.ap-link:hover svg, .ap-card:hover .ap-link svg{ transform:translateX(-4px); }
+.ap a:focus-visible{ outline:2px solid #0071e3; outline-offset:3px; border-radius:10px; }
+.ap-visual{ margin:clamp(40px,6vw,72px) auto 0; max-width:1120px; background:var(--ap-soft); border-radius:32px; overflow:hidden; }
+.ap-visual svg{ display:block; width:100%; height:auto; }
+@keyframes ap-breathe{ 50%{ transform:scale(1.05); } }
+.ap-br{ animation:ap-breathe 7s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+.ap-br.d1{ animation-delay:-1.2s; } .ap-br.d2{ animation-delay:-2.4s; } .ap-br.d3{ animation-delay:-3.6s; }
+.ap-head{ max-width:720px; }
+.ap-head p{ margin:18px 0 0; font-size:19px; line-height:1.6; color:var(--ap-mute); text-wrap:pretty; }
+.ap-bento{ margin-top:56px; display:flex; flex-direction:column; gap:20px; }
+.ap-row{ display:flex; flex-wrap:wrap; gap:20px; }
+.ap-card{ flex:1 1 300px; min-height:300px; background:var(--ap-soft); border-radius:28px; padding:clamp(28px,4vw,40px); display:flex; flex-direction:column; justify-content:space-between; gap:28px; position:relative; overflow:hidden; transition:transform .6s var(--ease); }
+.ap-card.wide{ flex:2 1 560px; min-height:340px; }
+.ap-card.tall{ min-height:340px; }
+a.ap-card:hover{ transform:translateY(-4px); }
+.ap-card .ap-tag{ font-size:13px; font-weight:600; color:var(--ap-mute); margin-bottom:10px; }
+.ap-card h3{ margin:0; font-size:clamp(1.5rem,2.2vw,1.9rem); font-weight:600; line-height:1.2; }
+.ap-card.wide h3{ font-size:clamp(1.6rem,2.6vw,2.25rem); }
+.ap-card p{ margin:14px 0 0; font-size:16px; color:var(--ap-mute); text-wrap:pretty; max-width:440px; }
+.ap-card .ap-link{ font-size:16px; position:relative; }
+.ap-card svg.deco{ position:absolute; inset-inline-end:-40px; bottom:-60px; width:260px; height:260px; pointer-events:none; }
+.ap-stat{ justify-content:center; gap:10px; }
+.ap-stat strong{ font-size:clamp(4rem,7vw,6rem); font-weight:700; line-height:1; letter-spacing:-.02em; }
+.ap-stat span{ font-size:17px; color:var(--ap-mute); max-width:240px; }
+.ap-split{ display:flex; flex-wrap:wrap; gap:56px 72px; align-items:flex-start; }
+.ap-split > .col{ flex:1 1 420px; min-width:0; }
+.ap-steps{ margin-top:56px; display:flex; flex-direction:column; gap:44px; }
+.ap-step .n{ font-size:14px; font-weight:600; color:#86868b; }
+.ap-step h3{ margin:6px 0 0; font-size:28px; font-weight:600; }
+.ap-step p{ margin:10px 0 0; font-size:18px; color:#86868b; max-width:460px; text-wrap:pretty; }
+.ap-stick{ flex:1 1 380px; min-width:0; position:sticky; top:96px; align-self:flex-start; }
+.ap-stick .box{ background:#161617; border-radius:32px; aspect-ratio:1/1; display:flex; align-items:center; justify-content:center; border:1px solid rgba(255,255,255,.1); }
+.ap-stick svg{ width:86%; height:auto; }
+.ap-about p{ margin:22px 0 0; font-size:20px; line-height:1.6; color:var(--ap-mute); text-wrap:pretty; max-width:760px; }
+.ap-mini{ flex:1 1 240px; background:var(--ap-soft); border-radius:28px; padding:32px; }
+.ap-mini .n{ font-size:14px; font-weight:600; color:var(--ap-blue); }
+.ap-mini div:last-child{ margin-top:12px; font-size:22px; font-weight:600; line-height:1.3; }
+.ap-quote{ flex:1 1 440px; margin:0; background:#fff; border-radius:28px; padding:36px; }
+.ap-quote .q{ font-size:56px; line-height:.6; color:var(--ap-blue); font-weight:700; }
+.ap-quote blockquote{ margin:14px 0 0; font-size:19px; line-height:1.55; font-weight:500; text-wrap:pretty; }
+.ap-quote figcaption{ margin-top:18px; font-size:14px; font-weight:600; color:var(--ap-mute); }
+.ap-cta{ text-align:center; }
+.ap-cta .ap-wrap{ max-width:760px; }
+.ap-cta p{ margin:20px auto 0; font-size:19px; color:#86868b; max-width:520px; text-wrap:pretty; }
+.ap-contact{ margin-top:48px; display:flex; flex-wrap:wrap; gap:10px 36px; justify-content:center; font-size:15px; color:#86868b; }
+.ap-contact a{ color:inherit; } .ap-contact a:hover{ color:#f5f5f7; }
+.ap-ltr{ direction:ltr; display:inline-block; }
+@media (prefers-reduced-motion: reduce){ .ap-br{ animation:none; } a.ap-card:hover{ transform:none; } }
+.ap .ap-mt28{ margin-top:28px; } .ap .ap-mt44{ margin-top:44px; } .ap .ap-mt48{ margin-top:48px; } .ap .ap-mt56{ margin-top:56px; } .ap .ap-top{ align-items:flex-start; }
