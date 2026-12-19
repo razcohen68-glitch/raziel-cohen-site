@@ -873,14 +873,6 @@ h1{ font-weight:700; }
 .ap .ap-pull{ margin:28px 0 0; padding:0; font-size:20px; line-height:1.55; font-weight:500; color:var(--ap-ink); text-wrap:pretty; }
 .ap .ap-about p.ap-eyebrow{ margin:0 0 12px; font-size:14px; color:var(--ap-blue); }
 
-/* home: "לא בטוחים מה מתאים?" picker */
-.ap-pickgrid{ margin-top:48px; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
-.ap-pick{ display:flex; flex-direction:column; gap:14px; background:#fff; border-radius:28px; padding:32px; color:inherit; text-decoration:none; transition:transform .6s var(--ease); }
-a.ap-pick:hover{ transform:translateY(-4px); }
-.ap-pick h3{ margin:0; font-size:22px; font-weight:600; line-height:1.3; }
-.ap-pick p{ margin:0; font-size:16px; color:var(--ap-mute); text-wrap:pretty; flex:1; }
-.ap-pick .ap-link{ font-size:16px; }
-
 /* a11y contrast fixes */
 .section-ink .steps{ background:rgba(255,255,255,.12); border-color:rgba(255,255,255,.12); }
 .section-ink .step{ background:#161617; }
