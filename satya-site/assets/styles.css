@@ -802,3 +802,65 @@ a.ap-card:hover{ transform:translateY(-4px); }
 .ap-ltr{ direction:ltr; display:inline-block; }
 @media (prefers-reduced-motion: reduce){ .ap-br{ animation:none; } a.ap-card:hover{ transform:none; } }
 .ap .ap-mt28{ margin-top:28px; } .ap .ap-mt44{ margin-top:44px; } .ap .ap-mt48{ margin-top:48px; } .ap .ap-mt56{ margin-top:56px; } .ap .ap-top{ align-items:flex-start; }
+
+/* ==========================================================================
+   ערכת עיצוב כל האתר - סגנון Apple (כחול ושחור). מבטל את משתני הצבע והרכיבים
+   המשותפים; דף הבית משתמש ב-ap-* משלו. להחזרה אחורה: למחוק מכאן עד סוף הקובץ.
+   ========================================================================== */
+:root{
+  --ink:#1d1d1f; --ink-soft:#6e6e73;
+  --paper:#ffffff; --paper-2:#f5f5f7; --paper-line:rgba(0,0,0,.1);
+  --coral:#0071e3; --coral-dim:#0066cc; --coral-darker:#004fa3; --gold:#2997ff;
+  --paper-soft:rgba(245,245,247,.78);
+  --display:'Heebo','Arial Hebrew',sans-serif;
+  --radius:28px; --container:1120px;
+}
+h1,h2,h3{ font-weight:600; letter-spacing:-.015em; line-height:1.15; }
+h1{ font-weight:700; }
+.eyebrow{ font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--coral-dim); }
+.eyebrow::before{ display:none; }
+.site-header{ background:rgba(255,255,255,.75); backdrop-filter:blur(24px) saturate(180%); -webkit-backdrop-filter:blur(24px) saturate(180%); box-shadow:none; border-bottom:1px solid rgba(0,0,0,.1); }
+.site-header .container{ height:60px; }
+.site-header.scrolled .container{ height:52px; }
+.brand-text{ font-size:17px; font-weight:600; }
+.main-nav > a, .nav-drop > button{ font-size:14px; border-radius:99px; padding:8px 14px; color:var(--ink); }
+.main-nav > a:hover, .nav-drop > button:hover, .nav-drop.open > button{ background:rgba(0,0,0,.05); }
+.main-nav > a.active{ color:var(--coral-dim); background:none; }
+.nav-drop-menu{ border-radius:20px; box-shadow:0 20px 50px rgba(0,0,0,.14); }
+.nav-drop-menu a:hover{ background:rgba(0,0,0,.05); }
+.nav-cta{ background:var(--coral) !important; color:#fff !important; padding:8px 18px !important; font-size:14px !important; font-weight:600 !important; }
+.nav-cta:hover{ background:#0077ed !important; color:#fff !important; }
+.btn{ border-width:1.5px; }
+.btn:hover{ transform:none; }
+.btn-primary, .btn-whatsapp, .cta-actions .btn-whatsapp, .hero-actions .btn-whatsapp{ background:var(--coral); color:#fff; border-color:var(--coral); }
+.btn-primary:hover, .btn-whatsapp:hover, .cta-actions .btn-whatsapp:hover, .hero-actions .btn-whatsapp:hover{ background:#0077ed; color:#fff; border-color:#0077ed; }
+.btn-outline{ border-color:var(--coral); color:var(--coral-dim); }
+.btn-outline:hover{ background:var(--coral); color:#fff; }
+.hero, .page-hero{ background:#fff; border-bottom:0; }
+.page-hero::after{ background:radial-gradient(circle, rgba(0,113,227,.08), transparent 70%); }
+.hero h1 em{ color:var(--coral-dim); }
+.hero-art, .page-hero-bg, .article-strip img{ filter:hue-rotate(175deg); }
+.section-soft{ background:var(--paper-2); border:0; }
+.section-ink{ background:#000; color:#f5f5f7; border:0; }
+.section-ink h2, .section-ink h3, .section-ink b, .section-ink .u-ink.u-ink, .section-ink .belief-list li{ color:#f5f5f7; }
+.section-ink p, .section-ink .section-head p, .section-ink .ink-soft-text, .section-ink .check-list span, .section-ink .step p{ color:#a1a1a6; }
+.section-ink .eyebrow, .section-ink p a, .section-ink .link{ color:#2997ff; }
+.section-ink .belief-list li, .section-ink .belief-list li:first-child{ border-color:rgba(255,255,255,.14); }
+.link-card{ background:var(--paper); border:1px solid rgba(0,0,0,.06); box-shadow:none; }
+.link-card:hover{ transform:translateY(-4px); box-shadow:0 18px 40px rgba(0,0,0,.1); border-color:rgba(0,0,0,.06); }
+.link-card::before{ display:none; }
+.link-card .tag{ letter-spacing:0; font-size:13px; font-weight:600; color:var(--ink-soft); }
+.link-card .link{ font-weight:500; color:var(--coral-dim); }
+.pillars-grid, .picker-grid, .steps, .accordion{ border-radius:var(--radius); overflow:hidden; border-color:rgba(0,0,0,.08); }
+.picker-grid .pillar-cell:hover{ box-shadow:inset 0 0 0 1px var(--coral); }
+.testimonial-card{ box-shadow:none; border-color:rgba(0,0,0,.06); }
+.cta-band{ background:#000; color:#f5f5f7; border:0; border-radius:var(--radius); }
+.cta-band::after{ display:none; }
+.cta-band h2{ color:#f5f5f7; }
+.cta-band p{ color:#a1a1a6; }
+.cta-band .btn-outline{ border-color:#f5f5f7; color:#f5f5f7; }
+.cta-band .btn-outline:hover{ background:#f5f5f7; color:#000; }
+.site-footer{ background:var(--paper-2); border-top:0; }
+.site-footer h3{ letter-spacing:0; text-transform:none; }
+.cookie-banner{ background:#1d1d1f; }
+::selection{ background:var(--coral); color:#fff; }
